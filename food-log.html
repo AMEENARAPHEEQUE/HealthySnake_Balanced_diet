@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy Snake Game - Food Log</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="food-log-page">
+  <header>
+    <div class="logo">Healthy Snake</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="game.html">Game</a>
+      <a href="food-log.html" class="active">Food Log</a>
+      <a href="#health-tips">Health Tips</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section id="food-log">
+    <h2>Log Your Food Intake</h2>
+    <div class="food-log-container">
+      <div class="food-input">
+        <h3>Add New Food</h3>
+        <div class="input-group">
+          <label for="food-name">Food Name:</label>
+          <input type="text" id="food-name" placeholder="What did you eat?">
+        </div>
+        <div class="input-group">
+          <label for="calories">Calories:</label>
+          <input type="number" id="calories" placeholder="Calories">
+        </div>
+        <div class="input-group">
+          <label for="food-category">Category:</label>
+          <select id="food-category">
+            <option value="fruits">Fruits & Vegetables</option>
+            <option value="proteins">Proteins</option>
+            <option value="grains">Grains</option>
+            <option value="dairy">Dairy</option>
+            <option value="snacks">Snacks</option>
+            <option value="beverages">Beverages</option>
+          </select>
+        </div>
+        <button id="add-food" class="primary-button">Add Food</button>
+      </div>
+      
+      <div id="food-list">
+        <h3>Today's Food Log</h3>
+        <div class="food-log-header">
+          <span>Food</span>
+          <span>Category</span>
+          <span>Calories</span>
+        </div>
+        <ul id="logged-food"></ul>
+        <div class="food-log-summary">
+          <p>Total Calories: <span id="total-calories">0</span></p>
+          <p>Daily Goal: <span id="calorie-goal">2000</span></p>
+          <div class="progress-bar">
+            <div id="calorie-progress" class="progress"></div>
+          </div>
+        </div>
+        <div class="food-log-actions">
+          <button id="clear-log" class="secondary-button">Clear Log</button>
+          <a href="game.html" class="primary-button">Play Game</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="nutrition-tips">
+    <h2>Nutrition Tips</h2>
+    <div class="tips-container">
+      <div class="tip-card">
+        <h3>Balanced Diet</h3>
+        <p>Aim for a mix of proteins, carbs, and healthy fats in each meal.</p>
+      </div>
+      <div class="tip-card">
+        <h3>Portion Control</h3>
+        <p>Use smaller plates to help control portion sizes and prevent overeating.</p>
+      </div>
+      <div class="tip-card">
+        <h3>Hydration</h3>
+        <p>Drink water before meals to help with digestion and portion control.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2023 Healthy Snake Game. All rights reserved.</p>
+    <p>Contact | Privacy Policy</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
